@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: erode-heatwave-dashboard
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
